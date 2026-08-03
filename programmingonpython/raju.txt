@@ -1,0 +1,10 @@
+The contents of text file is: this is my firstpython is a widely used, high-level,
+interpreted programming language known for its simplicity, readability, and versat
+ility.
+created by guido van rossum and first released in 1991, it is designed to allow pr
+ogrammers to express concepts in fewer lines of code compared to languages like ja
+va or c++.
+python is an open-source, object-oriented language that supports multiple paradigm
+s, making it ideal for beginners and professionals alike. file.
+i have created to store the python concepts details. i have saved the file after e
+ntering the details.
